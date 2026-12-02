@@ -32,6 +32,9 @@ The MCP server is remote (Streamable HTTP), needs no credentials and has read-on
 claude mcp add --transport http iomarkets https://iomarkets.dev/mcp
 ```
 
+In Claude Code, the plugin adds this server, this guide as a skill, and `/iomarkets:continue` to carry on a race
+lane's work: `/plugin marketplace add SergoVashakmadze/iomarkets-plugin`, then `/plugin install iomarkets@iomarkets`.
+
 Or in an MCP client's configuration:
 
 ```json
