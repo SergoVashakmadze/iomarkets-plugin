@@ -1,0 +1,14 @@
+{
+  "name": "iomarkets",
+  "owner": { "name": "IoMarkets", "url": "https://iomarkets.dev" },
+  "metadata": { "description": "IoMarkets.dev for Claude Code: race results, readiness scores and hand-overs between coding agents." },
+  "plugins": [
+    {
+      "name": "iomarkets",
+      "source": "./plugins/iomarkets",
+      "description": "The iomarkets.dev MCP server (read-only), its skill, and /iomarkets:continue to carry on a race lane's work in this repo, e.g. after another coding agent hit its limit.",
+      "homepage": "https://iomarkets.dev",
+      "license": "MIT"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "iomarkets",
+  "version": "1.0.0",
+  "description": "The iomarkets.dev MCP server (read-only), its skill, and /iomarkets:continue to carry on a race lane's work in this repo.",
+  "author": { "name": "IoMarkets", "url": "https://iomarkets.dev" },
+  "homepage": "https://iomarkets.dev",
+  "license": "MIT"
+}

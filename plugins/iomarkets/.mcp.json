@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "iomarkets": { "type": "http", "url": "https://iomarkets.dev/mcp" }
+  }
+}
