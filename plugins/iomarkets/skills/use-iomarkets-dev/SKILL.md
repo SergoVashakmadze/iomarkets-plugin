@@ -52,6 +52,10 @@ Read `tools/list` after connecting: its schemas are the contract. The same tools
    on file. The page is https://iomarkets.dev/radar.
 2. **How ready a repo is for agents:** `get_readiness` (one repo) or `compare_readiness` (several). If a repo has
    never been scored, the person can score it at https://iomarkets.dev/score/<owner>/<repo>.
+   `get_recurring_checks` lists what agents racing on the repo did more than once (protected paths tried, checks
+   weakened, tests rewritten, tests not run after the last edit), each with a ready-to-paste check that catches it
+   in CI, and the repo's trust record: automatic runs go straight through only once most of its recent runs
+   one-shot.
 3. **Issues an agent can take:** `find_ready_issues` returns the open issues the Issue Sweeper marked ready (clear,
    small, reproducible, unassigned) from its last sweep. No sweep yet: the person runs one at
    https://iomarkets.dev/sweep/<owner>/<repo>.
