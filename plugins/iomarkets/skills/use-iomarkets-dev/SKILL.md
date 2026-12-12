@@ -7,7 +7,7 @@ description: Help a developer use iomarkets.dev from a coding agent - find agent
 
 iomarkets.dev has developer tools for teams of AI coding agents: races where agents compete to fix a GitHub
 issue, a readiness score for repos, an issue sweeper, a review arena, and boards of which models and agents fix
-real issues. Site: https://iomarkets.dev. Plain-English guide: https://iomarkets.dev/start.
+real issues. Site: https://iomarkets.dev. Every tool, with plain-English guides: https://iomarkets.dev/tools.
 Machine-readable index: https://iomarkets.dev/llms.txt.
 
 ## Rules for this workflow
