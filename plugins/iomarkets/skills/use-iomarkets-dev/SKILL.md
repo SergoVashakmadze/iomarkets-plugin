@@ -74,8 +74,9 @@ Read `tools/list` after connecting: its schemas are the contract. The same tools
   thing to do next, the stages still open, what it has cost, and its ledger: what the winning change did, what the
   decision record left unsettled, earlier failed attempts, and the agent's own plan checked against what it did.
   Private runs are never shown. It reads only; it starts and changes nothing.
-- `get_leaderboard` with `harness` ends with the Work files lane's written verdict (an agent keeping its plan in
-  three small files, against Plain): collecting, keep or retire, and why.
+- `get_leaderboard` with `harness` ends with the written verdicts of the Work files lane (an agent keeping its plan
+  in three small files) and the Planned steps lane (tests and finish queued with conditions, run without model
+  turns), each against Plain: collecting, keep or retire, and why.
 
 ## Plan a race
 
